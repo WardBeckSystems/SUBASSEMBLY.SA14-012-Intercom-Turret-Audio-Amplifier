@@ -6,15 +6,6 @@ Ward-Beck Systems sub-assembly SA14-012. A circuit-board assembly used inside mo
 
 [M608](https://wardbecksystems.github.io/WBSps.ca/PAGES/M608.html) · [microCOM](https://wardbecksystems.github.io/WBSps.ca/PAGES/microCOM.html)
 
-| Folder | What is in it |
-|---|---|
-| [SCHEMATICS/](SCHEMATICS/) | schematics, component layouts, OrCAD projects (SCHEMATICS/ORCAD) |
-| [MECHANICAL/](MECHANICAL/) | board outlines, brackets, assemblies |
-| [KICAD/](KICAD/) | the board files converted to KiCad (one folder per board issue), top and bottom renders |
-| [MANUALS/](MANUALS/) | parts lists, manual pages |
-| [PHOTOS/](PHOTOS/) | photographs of the board |
-| [OCR/](OCR/) | the note of every file |
-
 ## Drawings (in the module and console repos)
 
 - [1981 - microCOM - 14-012-02-001.jpg](https://wardbecksystems.github.io/WBSps.ca/Products/MICRO%20SERIES/microCOM/1981%20-%20microCOM%20-%2014-012-02-001.jpg)
